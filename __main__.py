@@ -1,7 +1,7 @@
-"""CLI entry point for yolo_cam_ai.
+"""CLI entry point for yolo-cam.
 
 Usage:
-    python -m yolo_cam_ai <image> --weights <model.pt> --class-id <id> [options]
+    python -m yolo_cam <image> --weights <model.pt> --class-id <id> [options]
 """
 
 import argparse
